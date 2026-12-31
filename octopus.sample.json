@@ -1,0 +1,319 @@
+{
+  "updated": "2026-12-31T16:15:00+09:00",
+  "latest_reading_end": "2026-12-31T15:00:00+09:00",
+  "estimate": true,
+  "today": {
+    "date": "2026-12-31",
+    "kwh": 10.6,
+    "yen": 355.39,
+    "complete": false,
+    "happy_hour_discount_yen": 3.98,
+    "gov_subsidy_discount_yen": 10.6
+  },
+  "yesterday": {
+    "date": "2026-12-30",
+    "kwh": 30.92,
+    "yen": 959.83,
+    "gov_subsidy_discount_yen": 30.92
+  },
+  "cycle": {
+    "from": "2026-12-18",
+    "kwh": 338.46,
+    "yen": 10949.34,
+    "gov_subsidy_discount_yen": 338.46
+  },
+  "slots": [
+    {
+      "start": "00:00",
+      "kwh": 0.25,
+      "yen": 9.6,
+      "band": "standard"
+    },
+    {
+      "start": "00:30",
+      "kwh": 0.28,
+      "yen": 10.65,
+      "band": "standard"
+    },
+    {
+      "start": "01:00",
+      "kwh": 0.34,
+      "yen": 9.36,
+      "band": "night"
+    },
+    {
+      "start": "01:30",
+      "kwh": 0.26,
+      "yen": 7.35,
+      "band": "night"
+    },
+    {
+      "start": "02:00",
+      "kwh": 0.29,
+      "yen": 8.1,
+      "band": "night"
+    },
+    {
+      "start": "02:30",
+      "kwh": 0.32,
+      "yen": 8.86,
+      "band": "night"
+    },
+    {
+      "start": "03:00",
+      "kwh": 0.35,
+      "yen": 9.61,
+      "band": "night"
+    },
+    {
+      "start": "03:30",
+      "kwh": 0.27,
+      "yen": 7.6,
+      "band": "night"
+    },
+    {
+      "start": "04:00",
+      "kwh": 0.3,
+      "yen": 8.35,
+      "band": "night"
+    },
+    {
+      "start": "04:30",
+      "kwh": 0.33,
+      "yen": 9.11,
+      "band": "night"
+    },
+    {
+      "start": "05:00",
+      "kwh": 0.22,
+      "yen": 8.54,
+      "band": "standard"
+    },
+    {
+      "start": "05:30",
+      "kwh": 0.25,
+      "yen": 9.6,
+      "band": "standard"
+    },
+    {
+      "start": "06:00",
+      "kwh": 0.28,
+      "yen": 10.65,
+      "band": "standard"
+    },
+    {
+      "start": "06:30",
+      "kwh": 0.31,
+      "yen": 11.71,
+      "band": "standard"
+    },
+    {
+      "start": "07:00",
+      "kwh": 0.56,
+      "yen": 20.5,
+      "band": "standard"
+    },
+    {
+      "start": "07:30",
+      "kwh": 0.59,
+      "yen": 21.56,
+      "band": "standard"
+    },
+    {
+      "start": "08:00",
+      "kwh": 0.62,
+      "yen": 22.61,
+      "band": "standard"
+    },
+    {
+      "start": "08:30",
+      "kwh": 0.65,
+      "yen": 23.67,
+      "band": "standard"
+    },
+    {
+      "start": "09:00",
+      "kwh": 0.24,
+      "yen": 9.24,
+      "band": "standard"
+    },
+    {
+      "start": "09:30",
+      "kwh": 0.27,
+      "yen": 10.3,
+      "band": "standard"
+    },
+    {
+      "start": "10:00",
+      "kwh": 0.3,
+      "yen": 11.35,
+      "band": "standard"
+    },
+    {
+      "start": "10:30",
+      "kwh": 0.22,
+      "yen": 8.54,
+      "band": "standard"
+    },
+    {
+      "start": "11:00",
+      "kwh": 0.48,
+      "yen": 13.61,
+      "band": "day"
+    },
+    {
+      "start": "11:30",
+      "kwh": 0.51,
+      "yen": 14.41,
+      "band": "day"
+    },
+    {
+      "start": "12:00",
+      "kwh": 0.54,
+      "yen": 15.21,
+      "band": "day"
+    },
+    {
+      "start": "12:30",
+      "kwh": 0.46,
+      "yen": 13.07,
+      "band": "day"
+    },
+    {
+      "start": "13:00",
+      "kwh": 0.26,
+      "yen": 9.95,
+      "band": "standard"
+    },
+    {
+      "start": "13:30",
+      "kwh": 0.29,
+      "yen": 11.0,
+      "band": "standard"
+    },
+    {
+      "start": "14:00",
+      "kwh": 0.32,
+      "yen": 12.06,
+      "band": "standard"
+    },
+    {
+      "start": "14:30",
+      "kwh": 0.24,
+      "yen": 9.24,
+      "band": "standard"
+    },
+    {
+      "start": "15:00",
+      "kwh": null,
+      "yen": null,
+      "band": "standard"
+    },
+    {
+      "start": "15:30",
+      "kwh": null,
+      "yen": null,
+      "band": "standard"
+    },
+    {
+      "start": "16:00",
+      "kwh": null,
+      "yen": null,
+      "band": "standard"
+    },
+    {
+      "start": "16:30",
+      "kwh": null,
+      "yen": null,
+      "band": "standard"
+    },
+    {
+      "start": "17:00",
+      "kwh": null,
+      "yen": null,
+      "band": "standard"
+    },
+    {
+      "start": "17:30",
+      "kwh": null,
+      "yen": null,
+      "band": "standard"
+    },
+    {
+      "start": "18:00",
+      "kwh": null,
+      "yen": null,
+      "band": "standard"
+    },
+    {
+      "start": "18:30",
+      "kwh": null,
+      "yen": null,
+      "band": "standard"
+    },
+    {
+      "start": "19:00",
+      "kwh": null,
+      "yen": null,
+      "band": "standard"
+    },
+    {
+      "start": "19:30",
+      "kwh": null,
+      "yen": null,
+      "band": "standard"
+    },
+    {
+      "start": "20:00",
+      "kwh": null,
+      "yen": null,
+      "band": "standard"
+    },
+    {
+      "start": "20:30",
+      "kwh": null,
+      "yen": null,
+      "band": "standard"
+    },
+    {
+      "start": "21:00",
+      "kwh": null,
+      "yen": null,
+      "band": "standard"
+    },
+    {
+      "start": "21:30",
+      "kwh": null,
+      "yen": null,
+      "band": "standard"
+    },
+    {
+      "start": "22:00",
+      "kwh": null,
+      "yen": null,
+      "band": "standard"
+    },
+    {
+      "start": "22:30",
+      "kwh": null,
+      "yen": null,
+      "band": "standard"
+    },
+    {
+      "start": "23:00",
+      "kwh": null,
+      "yen": null,
+      "band": "standard"
+    },
+    {
+      "start": "23:30",
+      "kwh": null,
+      "yen": null,
+      "band": "standard"
+    }
+  ],
+  "current_band": {
+    "name": "standard",
+    "yen_per_kwh": 35.18
+  }
+}
